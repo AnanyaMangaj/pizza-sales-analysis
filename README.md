@@ -8,7 +8,7 @@ A comprehensive data analysis project exploring pizza sales data to uncover busi
 This project helps a pizza restaurant understand:
 
 - Sales performance & revenue distribution
-- Customer ordering behavior
+- Customer ordering behavior.       
 - Product popularity across categories and sizes
 
 ---  
