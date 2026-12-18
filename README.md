@@ -35,7 +35,7 @@ The restaurant wants to improve its sales strategy by.     answering:
 | Avg Pizzas Per Order | Customer basket size |
 
 ---
-
+   
 
 ## 📈 Analysis Performed   
 
